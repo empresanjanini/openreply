@@ -1,0 +1,35 @@
+# openreply
+
+> The open-source Manychat alternative
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
+- [CLAUDE.md](CLAUDE.md): additional project instructions.
+- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
+- [SECURITY.md](SECURITY.md): security reporting guidance.
+- [LICENSE](LICENSE): license terms.
+- [docs/](docs/): detailed technical documentation and references.
+
+## Technology
+
+- JavaScript / Node.js (`package.json`).
+
+## Project structure
+
+- `__tests__/`.
+- `app/`: application code.
+- `components/`.
+- `docs/`.
+- `lib/`: shared library code.
+- `prisma/`.
+- `public/`: public web root or static assets.
+- `scripts/`: developer and build scripts.
+- `types/`.
+- `worker/`.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/openreply)
+- Default branch: `main`.
