@@ -2,34 +2,25 @@
 
 > The open-source Manychat alternative
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
-- [CLAUDE.md](CLAUDE.md): additional project instructions.
-- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
-- [SECURITY.md](SECURITY.md): security reporting guidance.
-- [LICENSE](LICENSE): license terms.
-- [docs/](docs/): detailed technical documentation and references.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Technology
+## Project documentation
 
-- JavaScript / Node.js (`package.json`).
+- [Deploy Dokploy](./docs/deploy-dokploy.md): Deployment guide.
+- [Setup](./docs/setup.md): Application setup instructions.
 
-## Project structure
+## AI context
 
-- `__tests__/`.
-- `app/`: application code.
-- `components/`.
-- `docs/`.
-- `lib/`: shared library code.
-- `prisma/`.
-- `public/`: public web root or static assets.
-- `scripts/`: developer and build scripts.
-- `types/`.
-- `worker/`.
+- [Agents](./AGENTS.md): Instructions and context for AI coding agents.
+- [Claude](./CLAUDE.md): Instructions and context for AI coding agents.
 
-## Repository
+## Optional
 
-- [GitHub repository](https://github.com/empresanjanini/openreply)
-- Default branch: `main`.
+- [Contributing](./CONTRIBUTING.md): How to contribute to the project.
+- [Security](./SECURITY.md): Security and privacy guidance.
+- [Conversation Recovery](./docs/conversation-recovery.md): Additional project documentation.
+- [Delivery Retries](./docs/delivery-retries.md): Additional project documentation.
+- [Localization](./docs/localization.md): Additional project documentation.
+- [Stack](./docs/stack.md): Application stack and component overview.: Additional project documentation.
